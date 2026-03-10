@@ -1,6 +1,6 @@
 services:
   db:
-    image: mariadb:12.0.1
+    image: mariadb:11
     container_name: calculator-db
     restart: always
     environment:
